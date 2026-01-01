@@ -1,0 +1,19 @@
+{
+    "name": "ncsu/auth-api",
+    "autoload": {
+        "psr-4": {
+            "ParkingApp\\Core\\": "core/",
+            "ParkingApp\\Utils\\": "utils/",
+            "ParkingApp\\Config\\": "config/"
+        }
+    },
+    "authors": [
+        {
+            "name": "SupulCFG",
+            "email": "supuledirisinghe@gmail.com"
+        }
+    ],
+    "require": {
+        "jumbojett/openid-connect-php": "^1.0"
+    }
+}
